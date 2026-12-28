@@ -1,0 +1,13 @@
+[
+ {"id": "data", "name": "Data", "job": "evening", "kind": "code", "does": "Downloads NSE's official price file and refuses to go on if it looks incomplete"},
+ {"id": "actions", "name": "Corporate actions", "job": "evening", "kind": "code", "does": "Finds splits, bonuses, demergers and unexplained price jumps"},
+ {"id": "regime", "name": "Market brake", "job": "evening", "kind": "code", "does": "Counts how many stocks are in uptrends and halves positions when too few are"},
+ {"id": "trader", "name": "Paper trader", "job": "evening", "kind": "code", "does": "Books paper fills at NSE's official opening price"},
+ {"id": "risk", "name": "Risk", "job": "evening", "kind": "code", "does": "Checks the limits and can switch buying off"},
+ {"id": "screener", "name": "Screener", "job": "evening", "kind": "code", "does": "Ranks every liquid stock and lists the leaders near their highs"},
+ {"id": "planner", "name": "Planner", "job": "evening", "kind": "code", "does": "Writes the paper orders for the next opening"},
+ {"id": "reporter", "name": "Reporter", "job": "evening", "kind": "code", "does": "Updates this dashboard and raises alerts"},
+ {"id": "news", "name": "News", "job": "review", "kind": "claude", "does": "Reads company news on planned buys and holdings and flags trouble. Its flags are recorded, they do not block trades"},
+ {"id": "auditor", "name": "Auditor", "job": "review", "kind": "claude", "does": "Rebuilds the whole ledger from raw prices and looks for errors"},
+ {"id": "improver", "name": "Improver", "job": "review", "kind": "claude", "does": "Fixes faults, tests changed versions beside the original and creates new agents when a problem keeps coming back"}
+]

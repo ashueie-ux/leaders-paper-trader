@@ -1,0 +1,23 @@
+{
+ "name": "Leaders Near Highs v2",
+ "frozen": "2026-12-28",
+ "slots": 30,
+ "keep_rank": 60,
+ "score_days": 126,
+ "min_history": 252,
+ "min_value": 50000000,
+ "stage_average": 150,
+ "stage_rising_over": 20,
+ "high_days": 750,
+ "near_high": 0.15,
+ "breadth_floor": 0.4,
+ "weak_exposure": 0.5,
+ "max_share_of_value": 0.01,
+ "charges_buy": 0.001188,
+ "charges_sell": 0.001038,
+ "dp_charge": 15.34,
+ "large_value": 500000000,
+ "slippage_large": 0.001,
+ "slippage_small": 0.0025,
+ "write_off_after": 60
+}

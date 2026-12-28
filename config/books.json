@@ -1,0 +1,9 @@
+{
+ "start_after": "2026-12-28",
+ "history_from": "2023-08-01",
+ "capital": 1000000,
+ "default": "main",
+ "books": [
+  {"id": "main", "role": "original", "label": "Leaders v2", "why": "The frozen rules, exactly as backtested", "created": "2026-12-28", "overrides": {}}
+ ]
+}

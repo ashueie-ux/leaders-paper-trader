@@ -1,0 +1,43 @@
+name: Evening run
+on:
+  schedule:
+    - cron: "47 14 * * 1-5"   # 20:17 IST
+    - cron: "23 17 * * 1-5"   # 22:53 IST, a second try when NSE's file was late; it does nothing if the first run finished
+  workflow_dispatch:
+concurrency: evening
+permissions:
+  contents: write
+  issues: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt pytest
+      - uses: actions/cache@v4
+        with:
+          path: data/daily
+          key: prices-${{ github.run_id }}
+          restore-keys: prices-
+      - run: |
+          git config user.name "leaders-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - run: python -m pytest -q
+      - run: python -m leaders.run evening
+      - name: Save the records
+        if: always()
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -q -m "evening run $(TZ=Asia/Kolkata date +%F)"
+          git pull -q --rebase origin main && git push -q origin HEAD:main
+      - name: Raise an alert
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f out/alert.json ] || exit 0
+          jq --arg o "$GITHUB_REPOSITORY_OWNER" '. + {assignees: [$o]}' out/alert.json | gh api "repos/$GITHUB_REPOSITORY/issues" --input - --silent

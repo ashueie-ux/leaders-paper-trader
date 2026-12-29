@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:37:32Z",
+ "updated": "2026-12-29T21:37:33Z",
  "agents": {
   "data": {
    "state": "done",
@@ -8,10 +8,10 @@
    "finished": "2026-12-29T21:37:32Z"
   },
   "actions": {
-   "state": "done",
-   "message": "493 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks",
-   "started": "2026-12-29T01:20:14Z",
-   "finished": "2026-12-29T01:20:49Z"
+   "state": "working",
+   "message": "Checking splits, bonuses and jumps",
+   "started": "2026-12-29T21:37:33Z",
+   "finished": null
   },
   "regime": {
    "state": "done",
@@ -254,6 +254,12 @@
    "agent": "data",
    "event": "done",
    "message": "2,653 stocks priced for 2026-12-29, 846 sessions of history Today's file is not out yet"
+  },
+  {
+   "t": "2026-12-29T21:37:33Z",
+   "agent": "actions",
+   "event": "start",
+   "message": "Checking splits, bonuses and jumps"
   }
  ]
 }

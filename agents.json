@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:21:03Z",
+ "updated": "2026-12-29T01:21:04Z",
  "agents": {
   "data": {
    "state": "done",
@@ -32,10 +32,10 @@
    "finished": "2026-12-29T01:21:03Z"
   },
   "screener": {
-   "state": "done",
-   "message": "146 stocks qualify. Top three: DIVISLAB, SETL, TFCILTD",
-   "started": "2026-12-28T18:43:56Z",
-   "finished": "2026-12-28T18:43:56Z"
+   "state": "working",
+   "message": "Ranking the leaders",
+   "started": "2026-12-29T01:21:04Z",
+   "finished": null
   },
   "planner": {
    "state": "done",
@@ -206,6 +206,12 @@
    "agent": "risk",
    "event": "done",
    "message": "0 warnings. Buying is on"
+  },
+  {
+   "t": "2026-12-29T01:21:04Z",
+   "agent": "screener",
+   "event": "start",
+   "message": "Ranking the leaders"
   }
  ]
 }

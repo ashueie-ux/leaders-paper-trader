@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:20:55Z",
+ "updated": "2026-12-29T01:20:57Z",
  "agents": {
   "data": {
    "state": "done",
@@ -14,10 +14,10 @@
    "finished": "2026-12-29T01:20:49Z"
   },
   "regime": {
-   "state": "working",
-   "message": "Counting stocks above their 200-day average",
+   "state": "done",
+   "message": "46% of 876 liquid stocks are above it. The brake is next checked at the week's last close",
    "started": "2026-12-29T01:20:55Z",
-   "finished": null
+   "finished": "2026-12-29T01:20:57Z"
   },
   "trader": {
    "state": "done",
@@ -176,6 +176,12 @@
    "agent": "regime",
    "event": "start",
    "message": "Counting stocks above their 200-day average"
+  },
+  {
+   "t": "2026-12-29T01:20:57Z",
+   "agent": "regime",
+   "event": "done",
+   "message": "46% of 876 liquid stocks are above it. The brake is next checked at the week's last close"
   }
  ]
 }

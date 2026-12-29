@@ -102,7 +102,8 @@ def fetch():
         say.append(f"{p.traded[-1].sum():,} stocks priced for {p.dates[-1].date()}, {have + len(new):,} sessions of history")
         if str(p.dates[-1].date()) < str(today) and next_session(p.dates[-1].date()) <= str(today):
             say.append("Today's file is not out yet")
-            incident("late price file", f"No NSE file for {today} at {now_ist():%H:%M}")
+            if now_ist().hour >= 20:  # before the evening run it is simply too early
+                incident("late price file", f"No NSE file for {today} at {now_ist():%H:%M}")
     with working("actions", "Checking splits, bonuses and jumps") as say:
         value = np.median(np.nan_to_num(p.value)[-60:], axis=0)
         mine = held(state)

@@ -1,368 +1,368 @@
 {
- "date": "2026-12-29",
- "breadth": 0.4539,
+ "date": "2026-12-30",
+ "breadth": 0.4343,
  "liquid": 868,
- "qualified": 144,
+ "qualified": 134,
  "leaders": [
   {
    "symbol": "DIVISLAB",
    "sector": "Healthcare",
    "rank": 1,
-   "score": 56.1,
-   "return_6m": 1.021,
-   "from_high": 0.016,
-   "close": 13253.0
-  },
-  {
-   "symbol": "SBC",
-   "sector": "Textiles",
-   "rank": 2,
-   "score": 44.0,
-   "return_6m": 0.878,
-   "from_high": -0.099,
-   "close": 78.39
-  },
-  {
-   "symbol": "TFCILTD",
-   "sector": "Financial Services",
-   "rank": 3,
-   "score": 43.5,
-   "return_6m": 1.061,
-   "from_high": -0.12,
-   "close": 155.66
-  },
-  {
-   "symbol": "LAURUSLABS",
-   "sector": "Healthcare",
-   "rank": 4,
-   "score": 40.5,
-   "return_6m": 0.914,
-   "from_high": -0.02,
-   "close": 2871.7
-  },
-  {
-   "symbol": "SETL",
-   "sector": "Capital Goods",
-   "rank": 5,
-   "score": 38.7,
-   "return_6m": 1.387,
-   "from_high": -0.039,
-   "close": 557.25
-  },
-  {
-   "symbol": "KRISHANA",
-   "sector": "Chemicals",
-   "rank": 6,
-   "score": 34.2,
-   "return_6m": 0.895,
-   "from_high": 0.007,
-   "close": 258.48
+   "score": 56.0,
+   "return_6m": 1.02,
+   "from_high": 0.001,
+   "close": 13290.0
   },
   {
    "symbol": "SAILIFE",
    "sector": "Healthcare",
-   "rank": 7,
-   "score": 34.2,
-   "return_6m": 0.795,
-   "from_high": -0.008,
-   "close": 2240.0
-  },
-  {
-   "symbol": "MENONBE",
-   "sector": "Automobile and Auto Components",
-   "rank": 8,
-   "score": 33.7,
-   "return_6m": 1.302,
-   "from_high": -0.09,
-   "close": 372.8
-  },
-  {
-   "symbol": "ATHERENERG",
-   "sector": "Automobile and Auto Components",
-   "rank": 10,
-   "score": 32.8,
-   "return_6m": 0.993,
-   "from_high": -0.042,
-   "close": 2160.0
-  },
-  {
-   "symbol": "ETERNAL",
-   "sector": "Consumer Services",
-   "rank": 11,
-   "score": 32.4,
-   "return_6m": 0.59,
-   "from_high": -0.004,
-   "close": 412.35
-  },
-  {
-   "symbol": "MANOMAY",
-   "sector": "Textiles",
-   "rank": 12,
-   "score": 32.4,
-   "return_6m": 0.598,
-   "from_high": -0.071,
-   "close": 292.65
-  },
-  {
-   "symbol": "SYNCOMF",
-   "sector": "Healthcare",
-   "rank": 13,
-   "score": 32.1,
-   "return_6m": 1.314,
-   "from_high": 0.02,
-   "close": 32.21
+   "rank": 2,
+   "score": 34.7,
+   "return_6m": 0.807,
+   "from_high": -0.015,
+   "close": 2230.0
   },
   {
    "symbol": "SONACOMS",
    "sector": "Automobile and Auto Components",
-   "rank": 14,
-   "score": 31.9,
-   "return_6m": 0.627,
-   "from_high": -0.003,
-   "close": 1010.0
+   "rank": 3,
+   "score": 33.8,
+   "return_6m": 0.668,
+   "from_high": 0.017,
+   "close": 1034.0
   },
   {
-   "symbol": "MBAPL",
-   "sector": "Chemicals",
-   "rank": 15,
-   "score": 30.2,
-   "return_6m": 0.763,
-   "from_high": -0.051,
-   "close": 198.29
-  },
-  {
-   "symbol": "DIACABS",
-   "sector": "Capital Goods",
-   "rank": 18,
-   "score": 29.5,
-   "return_6m": 0.91,
-   "from_high": -0.077,
-   "close": 398.35
-  },
-  {
-   "symbol": "PGIL",
-   "sector": "Textiles",
-   "rank": 20,
-   "score": 29.2,
-   "return_6m": 0.774,
-   "from_high": 0.001,
-   "close": 1776.9
-  },
-  {
-   "symbol": "THELEELA",
+   "symbol": "ETERNAL",
    "sector": "Consumer Services",
-   "rank": 21,
-   "score": 28.8,
-   "return_6m": 0.622,
-   "from_high": -0.034,
-   "close": 777.65
+   "rank": 4,
+   "score": 31.1,
+   "return_6m": 0.563,
+   "from_high": -0.001,
+   "close": 413.5
   },
   {
-   "symbol": "KALYANKJIL",
-   "sector": "Consumer Durables",
-   "rank": 23,
-   "score": 28.3,
-   "return_6m": 0.921,
+   "symbol": "KRISHANA",
+   "sector": "Chemicals",
+   "rank": 5,
+   "score": 31.0,
+   "return_6m": 0.817,
+   "from_high": -0.038,
+   "close": 250.03
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "sector": "Healthcare",
+   "rank": 6,
+   "score": 30.5,
+   "return_6m": 0.734,
+   "from_high": -0.102,
+   "close": 2631.3
+  },
+  {
+   "symbol": "SETL",
+   "sector": "Capital Goods",
+   "rank": 7,
+   "score": 30.1,
+   "return_6m": 1.062,
    "from_high": -0.087,
-   "close": 726.0
+   "close": 529.4
   },
   {
    "symbol": "PVRINOX",
    "sector": "Media Entertainment & Publication",
-   "rank": 24,
-   "score": 28.1,
-   "return_6m": 0.641,
-   "from_high": -0.136,
-   "close": 1577.5
+   "rank": 8,
+   "score": 29.8,
+   "return_6m": 0.681,
+   "from_high": -0.115,
+   "close": 1616.3
   },
   {
-   "symbol": "LUMAXTECH",
-   "sector": "Automobile and Auto Components",
-   "rank": 25,
-   "score": 28.1,
-   "return_6m": 0.827,
-   "from_high": -0.01,
-   "close": 2746.6
+   "symbol": "MANOMAY",
+   "sector": "Textiles",
+   "rank": 9,
+   "score": 29.7,
+   "return_6m": 0.555,
+   "from_high": -0.099,
+   "close": 283.8
   },
   {
    "symbol": "GLENMARK",
    "sector": "Healthcare",
-   "rank": 26,
-   "score": 28.0,
-   "return_6m": 0.515,
-   "from_high": -0.013,
-   "close": 3312.9
+   "rank": 10,
+   "score": 29.6,
+   "return_6m": 0.548,
+   "from_high": 0.017,
+   "close": 3412.5
+  },
+  {
+   "symbol": "MBAPL",
+   "sector": "Chemicals",
+   "rank": 11,
+   "score": 29.1,
+   "return_6m": 0.736,
+   "from_high": -0.066,
+   "close": 195.17
   },
   {
    "symbol": "SANSERA",
    "sector": "Automobile and Auto Components",
-   "rank": 27,
-   "score": 27.4,
-   "return_6m": 0.677,
-   "from_high": -0.042,
-   "close": 5266.3
+   "rank": 12,
+   "score": 29.0,
+   "return_6m": 0.724,
+   "from_high": 0.002,
+   "close": 5511.5
   },
   {
-   "symbol": "SUDEEPPHRM",
-   "sector": "Chemicals",
-   "rank": 29,
-   "score": 26.4,
-   "return_6m": 0.855,
-   "from_high": -0.077,
-   "close": 1522.8
+   "symbol": "MENONBE",
+   "sector": "Automobile and Auto Components",
+   "rank": 13,
+   "score": 28.8,
+   "return_6m": 1.127,
+   "from_high": -0.14,
+   "close": 352.2
   },
   {
-   "symbol": "PPLPHARMA",
+   "symbol": "ATHERENERG",
+   "sector": "Automobile and Auto Components",
+   "rank": 15,
+   "score": 27.9,
+   "return_6m": 0.841,
+   "from_high": -0.068,
+   "close": 2100.0
+  },
+  {
+   "symbol": "THELEELA",
+   "sector": "Consumer Services",
+   "rank": 16,
+   "score": 27.6,
+   "return_6m": 0.601,
+   "from_high": -0.055,
+   "close": 761.0
+  },
+  {
+   "symbol": "DIACABS",
+   "sector": "Capital Goods",
+   "rank": 17,
+   "score": 27.2,
+   "return_6m": 0.843,
+   "from_high": -0.106,
+   "close": 385.9
+  },
+  {
+   "symbol": "SYNCOMF",
    "sector": "Healthcare",
-   "rank": 30,
-   "score": 26.0,
-   "return_6m": 0.619,
-   "from_high": -0.124,
-   "close": 269.86
+   "rank": 19,
+   "score": 27.1,
+   "return_6m": 1.12,
+   "from_high": -0.073,
+   "close": 30.23
   },
   {
-   "symbol": "FORCEMOT",
+   "symbol": "LUMAXTECH",
    "sector": "Automobile and Auto Components",
-   "rank": 31,
-   "score": 25.1,
-   "return_6m": 0.51,
-   "from_high": -0.007,
-   "close": 26920.0
-  },
-  {
-   "symbol": "RKFORGE",
-   "sector": "Automobile and Auto Components",
-   "rank": 32,
-   "score": 25.0,
-   "return_6m": 0.635,
-   "from_high": -0.142,
-   "close": 913.15
+   "rank": 20,
+   "score": 26.9,
+   "return_6m": 0.793,
+   "from_high": -0.049,
+   "close": 2750.2
   },
   {
    "symbol": "LENSKART",
    "sector": "Consumer Services",
-   "rank": 33,
-   "score": 24.9,
-   "return_6m": 0.414,
-   "from_high": -0.062,
-   "close": 715.5
+   "rank": 21,
+   "score": 26.4,
+   "return_6m": 0.447,
+   "from_high": -0.023,
+   "close": 745.0
   },
   {
-   "symbol": "NAVINFLUOR",
-   "sector": "Chemicals",
-   "rank": 35,
-   "score": 24.2,
-   "return_6m": 0.567,
-   "from_high": -0.03,
-   "close": 11730.0
+   "symbol": "KALYANKJIL",
+   "sector": "Consumer Durables",
+   "rank": 22,
+   "score": 26.0,
+   "return_6m": 0.849,
+   "from_high": -0.101,
+   "close": 715.0
   },
   {
    "symbol": "WELSPUNLIV",
    "sector": "Textiles",
-   "rank": 38,
-   "score": 24.1,
-   "return_6m": 0.651,
-   "from_high": -0.117,
-   "close": 267.45
+   "rank": 23,
+   "score": 25.9,
+   "return_6m": 0.697,
+   "from_high": -0.11,
+   "close": 269.6
   },
   {
-   "symbol": "UNIMECH",
-   "sector": "Capital Goods",
-   "rank": 39,
-   "score": 23.8,
-   "return_6m": 0.752,
-   "from_high": -0.1,
-   "close": 1912.6
+   "symbol": "PGIL",
+   "sector": "Textiles",
+   "rank": 24,
+   "score": 25.5,
+   "return_6m": 0.685,
+   "from_high": -0.065,
+   "close": 1698.3
   },
   {
-   "symbol": "AARTIPHARM",
-   "sector": "Healthcare",
-   "rank": 41,
-   "score": 23.7,
-   "return_6m": 0.748,
-   "from_high": -0.052,
-   "close": 1180.4
-  },
-  {
-   "symbol": "MACPOWER",
-   "sector": "Capital Goods",
-   "rank": 42,
-   "score": 23.2,
-   "return_6m": 0.828,
-   "from_high": -0.129,
-   "close": 2408.9
-  },
-  {
-   "symbol": "APLLTD",
-   "sector": "Healthcare",
-   "rank": 46,
-   "score": 22.7,
-   "return_6m": 0.487,
-   "from_high": -0.103,
-   "close": 1170.1
-  },
-  {
-   "symbol": "ROSSTECH",
-   "sector": "Capital Goods",
-   "rank": 47,
-   "score": 22.6,
-   "return_6m": 0.688,
-   "from_high": -0.127,
-   "close": 1567.9
-  },
-  {
-   "symbol": "KMEW",
-   "sector": "Services",
-   "rank": 48,
-   "score": 22.5,
-   "return_6m": 0.636,
-   "from_high": -0.058,
-   "close": 728.35
-  },
-  {
-   "symbol": "PERSISTENT",
-   "sector": "Information Technology",
-   "rank": 49,
-   "score": 22.4,
-   "return_6m": 0.421,
-   "from_high": -0.1,
-   "close": 6108.0
-  },
-  {
-   "symbol": "AETHER",
+   "symbol": "SUDEEPPHRM",
    "sector": "Chemicals",
-   "rank": 50,
-   "score": 22.2,
-   "return_6m": 0.562,
-   "from_high": -0.007,
-   "close": 2097.0
-  },
-  {
-   "symbol": "SAMBHV",
-   "sector": "Capital Goods",
-   "rank": 51,
-   "score": 22.1,
-   "return_6m": 0.647,
-   "from_high": -0.045,
-   "close": 182.1
-  },
-  {
-   "symbol": "CRAFTSMAN",
-   "sector": "Automobile and Auto Components",
-   "rank": 52,
-   "score": 22.1,
-   "return_6m": 0.453,
-   "from_high": -0.014,
-   "close": 13641.0
+   "rank": 25,
+   "score": 25.3,
+   "return_6m": 0.819,
+   "from_high": -0.065,
+   "close": 1543.0
   },
   {
    "symbol": "COFORGE",
    "sector": "Information Technology",
-   "rank": 53,
-   "score": 22.0,
-   "return_6m": 0.507,
-   "from_high": -0.045,
-   "close": 2248.0
+   "rank": 29,
+   "score": 24.5,
+   "return_6m": 0.563,
+   "from_high": -0.026,
+   "close": 2291.0
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "sector": "Automobile and Auto Components",
+   "rank": 31,
+   "score": 24.1,
+   "return_6m": 0.5,
+   "from_high": 0.026,
+   "close": 14193.0
+  },
+  {
+   "symbol": "BLSE",
+   "sector": "Information Technology",
+   "rank": 33,
+   "score": 23.9,
+   "return_6m": 0.553,
+   "from_high": -0.145,
+   "close": 181.09
+  },
+  {
+   "symbol": "SAMBHV",
+   "sector": "Capital Goods",
+   "rank": 35,
+   "score": 23.3,
+   "return_6m": 0.68,
+   "from_high": -0.044,
+   "close": 182.26
+  },
+  {
+   "symbol": "AETHER",
+   "sector": "Chemicals",
+   "rank": 36,
+   "score": 23.0,
+   "return_6m": 0.582,
+   "from_high": 0.018,
+   "close": 2150.0
+  },
+  {
+   "symbol": "AARTIPHARM",
+   "sector": "Healthcare",
+   "rank": 38,
+   "score": 22.8,
+   "return_6m": 0.719,
+   "from_high": -0.061,
+   "close": 1168.8
+  },
+  {
+   "symbol": "PERSISTENT",
+   "sector": "Information Technology",
+   "rank": 39,
+   "score": 22.2,
+   "return_6m": 0.419,
+   "from_high": -0.096,
+   "close": 6139.0
+  },
+  {
+   "symbol": "NAVINFLUOR",
+   "sector": "Chemicals",
+   "rank": 40,
+   "score": 22.2,
+   "return_6m": 0.517,
+   "from_high": -0.035,
+   "close": 11665.0
+  },
+  {
+   "symbol": "ANANDRATHI",
+   "sector": "Financial Services",
+   "rank": 44,
+   "score": 21.7,
+   "return_6m": 0.247,
+   "from_high": -0.046,
+   "close": 2465.0
+  },
+  {
+   "symbol": "UNIMECH",
+   "sector": "Capital Goods",
+   "rank": 45,
+   "score": 21.4,
+   "return_6m": 0.667,
+   "from_high": -0.081,
+   "close": 1953.5
+  },
+  {
+   "symbol": "FORCEMOT",
+   "sector": "Automobile and Auto Components",
+   "rank": 46,
+   "score": 21.4,
+   "return_6m": 0.43,
+   "from_high": -0.02,
+   "close": 26570.0
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "sector": "Financial Services",
+   "rank": 47,
+   "score": 20.8,
+   "return_6m": 0.291,
+   "from_high": -0.057,
+   "close": 506.3
+  },
+  {
+   "symbol": "ANTHEM",
+   "sector": "Healthcare",
+   "rank": 48,
+   "score": 20.8,
+   "return_6m": 0.395,
+   "from_high": -0.031,
+   "close": 1075.1
+  },
+  {
+   "symbol": "PTCIL",
+   "sector": "Capital Goods",
+   "rank": 51,
+   "score": 20.2,
+   "return_6m": 0.499,
+   "from_high": -0.078,
+   "close": 25705.0
+  },
+  {
+   "symbol": "RUBICON",
+   "sector": "Healthcare",
+   "rank": 52,
+   "score": 20.1,
+   "return_6m": 0.53,
+   "from_high": -0.039,
+   "close": 2145.8
+  },
+  {
+   "symbol": "PNB",
+   "sector": "Financial Services",
+   "rank": 54,
+   "score": 20.0,
+   "return_6m": 0.353,
+   "from_high": -0.078,
+   "close": 144.3
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "sector": "Chemicals",
+   "rank": 56,
+   "score": 19.7,
+   "return_6m": 0.414,
+   "from_high": -0.025,
+   "close": 5605.5
   }
  ],
  "ranks": {}

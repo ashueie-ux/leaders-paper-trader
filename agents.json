@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:57:18Z",
+ "updated": "2026-12-30T20:57:19Z",
  "agents": {
   "data": {
    "state": "done",
@@ -32,10 +32,10 @@
    "finished": "2026-12-30T20:57:18Z"
   },
   "screener": {
-   "state": "done",
-   "message": "144 stocks qualify. Top three: DIVISLAB, SBC, TFCILTD",
-   "started": "2026-12-29T22:46:01Z",
-   "finished": "2026-12-29T22:46:02Z"
+   "state": "working",
+   "message": "Ranking the leaders",
+   "started": "2026-12-30T20:57:19Z",
+   "finished": null
   },
   "planner": {
    "state": "done",
@@ -494,6 +494,12 @@
    "agent": "risk",
    "event": "done",
    "message": "0 warnings. Buying is on"
+  },
+  {
+   "t": "2026-12-30T20:57:19Z",
+   "agent": "screener",
+   "event": "start",
+   "message": "Ranking the leaders"
   }
  ]
 }

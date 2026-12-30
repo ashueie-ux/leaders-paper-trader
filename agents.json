@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:57:21Z",
+ "updated": "2026-12-30T20:57:22Z",
  "agents": {
   "data": {
    "state": "done",
@@ -38,10 +38,10 @@
    "finished": "2026-12-30T20:57:21Z"
   },
   "planner": {
-   "state": "done",
-   "message": "Nothing to trade on 2026-12-30. Stocks change after each month's last close",
-   "started": "2026-12-29T22:46:03Z",
-   "finished": "2026-12-29T22:46:05Z"
+   "state": "working",
+   "message": "Writing the next orders",
+   "started": "2026-12-30T20:57:22Z",
+   "finished": null
   },
   "reporter": {
    "state": "done",
@@ -506,6 +506,12 @@
    "agent": "screener",
    "event": "done",
    "message": "134 stocks qualify. Top three: DIVISLAB, SAILIFE, SONACOMS"
+  },
+  {
+   "t": "2026-12-30T20:57:22Z",
+   "agent": "planner",
+   "event": "start",
+   "message": "Writing the next orders"
   }
  ]
 }

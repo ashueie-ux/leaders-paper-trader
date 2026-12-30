@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:50:56Z",
+ "updated": "2026-12-30T22:50:57Z",
  "agents": {
   "data": {
    "state": "done",
@@ -32,10 +32,10 @@
    "finished": "2026-12-30T22:50:56Z"
   },
   "screener": {
-   "state": "done",
-   "message": "134 stocks qualify. Top three: DIVISLAB, SAILIFE, SONACOMS",
-   "started": "2026-12-30T20:57:19Z",
-   "finished": "2026-12-30T20:57:21Z"
+   "state": "working",
+   "message": "Ranking the leaders",
+   "started": "2026-12-30T22:50:57Z",
+   "finished": null
   },
   "planner": {
    "state": "done",
@@ -590,6 +590,12 @@
    "agent": "risk",
    "event": "done",
    "message": "0 warnings. Buying is on"
+  },
+  {
+   "t": "2026-12-30T22:50:57Z",
+   "agent": "screener",
+   "event": "start",
+   "message": "Ranking the leaders"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:07:11Z",
+ "updated": "2026-12-31T21:07:13Z",
  "agents": {
   "data": {
    "state": "done",
@@ -20,10 +20,10 @@
    "finished": "2026-12-31T21:07:11Z"
   },
   "trader": {
-   "state": "done",
-   "message": "No new session to book",
-   "started": "2026-12-30T22:50:52Z",
-   "finished": "2026-12-30T22:50:53Z"
+   "state": "working",
+   "message": "Booking fills for 1 session(s)",
+   "started": "2026-12-31T21:07:13Z",
+   "finished": null
   },
   "risk": {
    "state": "done",
@@ -662,6 +662,12 @@
    "agent": "regime",
    "event": "done",
    "message": "44% of 867 liquid stocks are above it. The brake is next checked at the week's last close"
+  },
+  {
+   "t": "2026-12-31T21:07:13Z",
+   "agent": "trader",
+   "event": "start",
+   "message": "Booking fills for 1 session(s)"
   }
  ]
 }

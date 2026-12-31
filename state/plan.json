@@ -1,10 +1,191 @@
 {
- "as_of": "2026-12-30",
- "for": "2026-12-31",
+ "as_of": "2026-12-31",
+ "for": "2027-01-01",
  "books": {
   "main": {
    "sell": [],
-   "buy": []
+   "buy": [
+    {
+     "symbol": "DIVISLAB",
+     "qty": 2,
+     "close": 13080.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "SONACOMS",
+     "qty": 32,
+     "close": 1034.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "LAURUSLABS",
+     "qty": 12,
+     "close": 2687.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "SAILIFE",
+     "qty": 15,
+     "close": 2186.3,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "KRISHANA",
+     "qty": 130,
+     "close": 256.04,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "MENONBE",
+     "qty": 92,
+     "close": 360.5,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "MANOMAY",
+     "qty": 114,
+     "close": 291.95,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "COFORGE",
+     "qty": 14,
+     "close": 2290.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "GLENMARK",
+     "qty": 9,
+     "close": 3361.3,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "LUMAXTECH",
+     "qty": 11,
+     "close": 2879.9,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "SANSERA",
+     "qty": 6,
+     "close": 5486.9,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "MBAPL",
+     "qty": 162,
+     "close": 204.7,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "THELEELA",
+     "qty": 42,
+     "close": 779.5,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "ATHERENERG",
+     "qty": 15,
+     "close": 2097.7,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "PVRINOX",
+     "qty": 20,
+     "close": 1607.5,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "ETERNAL",
+     "qty": 79,
+     "close": 417.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "DIACABS",
+     "qty": 86,
+     "close": 386.2,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "SUDEEPPHRM",
+     "qty": 21,
+     "close": 1549.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "KALYANKJIL",
+     "qty": 47,
+     "close": 694.75,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "PPLPHARMA",
+     "qty": 123,
+     "close": 270.42,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "CRAFTSMAN",
+     "qty": 2,
+     "close": 14001.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "RKFORGE",
+     "qty": 36,
+     "close": 915.15,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "SYNCOMF",
+     "qty": 1153,
+     "close": 28.89,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "WELSPUNLIV",
+     "qty": 122,
+     "close": 271.65,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "FORCEMOT",
+     "qty": 1,
+     "close": 27200.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "ANANDRATHI",
+     "qty": 13,
+     "close": 2490.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "AETHER",
+     "qty": 15,
+     "close": 2109.7,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "KMEW",
+     "qty": 46,
+     "close": 720.35,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "SAMBHV",
+     "qty": 182,
+     "close": 183.0,
+     "reason": "Leader near its high"
+    },
+    {
+     "symbol": "MACPOWER",
+     "qty": 13,
+     "close": 2431.7,
+     "reason": "Leader near its high"
+    }
+   ]
   }
  }
 }

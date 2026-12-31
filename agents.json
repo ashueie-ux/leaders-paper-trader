@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:44:06Z",
+ "updated": "2026-12-31T22:44:07Z",
  "agents": {
   "data": {
    "state": "done",
@@ -44,10 +44,10 @@
    "finished": "2026-12-31T22:44:06Z"
   },
   "reporter": {
-   "state": "done",
-   "message": "Dashboard updated, alert ready: 30 buys, 0 sales planned",
-   "started": "2026-12-31T21:07:27Z",
-   "finished": "2026-12-31T21:07:29Z"
+   "state": "working",
+   "message": "Updating the dashboard",
+   "started": "2026-12-31T22:44:07Z",
+   "finished": null
   }
  },
  "log": [
@@ -806,6 +806,12 @@
    "agent": "planner",
    "event": "done",
    "message": "For 2027-01-01: 30 buys, 0 sales"
+  },
+  {
+   "t": "2026-12-31T22:44:07Z",
+   "agent": "reporter",
+   "event": "start",
+   "message": "Updating the dashboard"
   }
  ]
 }

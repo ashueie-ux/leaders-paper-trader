@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:07:22Z",
+ "updated": "2026-12-31T21:07:24Z",
  "agents": {
   "data": {
    "state": "done",
@@ -38,10 +38,10 @@
    "finished": "2026-12-31T21:07:22Z"
   },
   "planner": {
-   "state": "done",
-   "message": "Nothing to trade on 2026-12-31. Stocks change after each month's last close",
-   "started": "2026-12-30T22:51:00Z",
-   "finished": "2026-12-30T22:51:02Z"
+   "state": "working",
+   "message": "Writing the next orders",
+   "started": "2026-12-31T21:07:24Z",
+   "finished": null
   },
   "reporter": {
    "state": "done",
@@ -698,6 +698,12 @@
    "agent": "screener",
    "event": "done",
    "message": "142 stocks qualify. Top three: DIVISLAB, SONACOMS, LAURUSLABS"
+  },
+  {
+   "t": "2026-12-31T21:07:24Z",
+   "agent": "planner",
+   "event": "start",
+   "message": "Writing the next orders"
   }
  ]
 }

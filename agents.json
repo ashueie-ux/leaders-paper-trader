@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:44:04Z",
+ "updated": "2026-12-31T22:44:06Z",
  "agents": {
   "data": {
    "state": "done",
@@ -38,10 +38,10 @@
    "finished": "2026-12-31T22:44:03Z"
   },
   "planner": {
-   "state": "working",
-   "message": "Writing the next orders",
+   "state": "done",
+   "message": "For 2027-01-01: 30 buys, 0 sales",
    "started": "2026-12-31T22:44:04Z",
-   "finished": null
+   "finished": "2026-12-31T22:44:06Z"
   },
   "reporter": {
    "state": "done",
@@ -800,6 +800,12 @@
    "agent": "planner",
    "event": "start",
    "message": "Writing the next orders"
+  },
+  {
+   "t": "2026-12-31T22:44:06Z",
+   "agent": "planner",
+   "event": "done",
+   "message": "For 2027-01-01: 30 buys, 0 sales"
   }
  ]
 }

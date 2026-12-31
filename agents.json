@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:07:16Z",
+ "updated": "2026-12-31T21:07:19Z",
  "agents": {
   "data": {
    "state": "done",
@@ -26,10 +26,10 @@
    "finished": "2026-12-31T21:07:15Z"
   },
   "risk": {
-   "state": "working",
-   "message": "Checking limits",
+   "state": "done",
+   "message": "0 warnings. Buying is on",
    "started": "2026-12-31T21:07:16Z",
-   "finished": null
+   "finished": "2026-12-31T21:07:19Z"
   },
   "screener": {
    "state": "done",
@@ -680,6 +680,12 @@
    "agent": "risk",
    "event": "start",
    "message": "Checking limits"
+  },
+  {
+   "t": "2026-12-31T21:07:19Z",
+   "agent": "risk",
+   "event": "done",
+   "message": "0 warnings. Buying is on"
   }
  ]
 }

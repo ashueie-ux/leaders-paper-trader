@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:07:00Z",
+ "updated": "2026-12-31T21:07:09Z",
  "agents": {
   "data": {
    "state": "done",
@@ -14,10 +14,10 @@
    "finished": "2026-12-31T21:07:00Z"
   },
   "regime": {
-   "state": "done",
-   "message": "43% of 868 liquid stocks are above it. The brake is next checked at the week's last close",
-   "started": "2026-12-30T22:50:48Z",
-   "finished": "2026-12-30T22:50:50Z"
+   "state": "working",
+   "message": "Counting stocks above their 200-day average",
+   "started": "2026-12-31T21:07:09Z",
+   "finished": null
   },
   "trader": {
    "state": "done",
@@ -650,6 +650,12 @@
    "agent": "actions",
    "event": "done",
    "message": "493 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2026-12-31T21:07:09Z",
+   "agent": "regime",
+   "event": "start",
+   "message": "Counting stocks above their 200-day average"
   }
  ]
 }

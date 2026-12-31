@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:44:00Z",
+ "updated": "2026-12-31T22:44:01Z",
  "agents": {
   "data": {
    "state": "done",
@@ -32,10 +32,10 @@
    "finished": "2026-12-31T22:44:00Z"
   },
   "screener": {
-   "state": "done",
-   "message": "142 stocks qualify. Top three: DIVISLAB, SONACOMS, LAURUSLABS",
-   "started": "2026-12-31T21:07:20Z",
-   "finished": "2026-12-31T21:07:22Z"
+   "state": "working",
+   "message": "Ranking the leaders",
+   "started": "2026-12-31T22:44:01Z",
+   "finished": null
   },
   "planner": {
    "state": "done",
@@ -782,6 +782,12 @@
    "agent": "risk",
    "event": "done",
    "message": "0 warnings. Buying is on"
+  },
+  {
+   "t": "2026-12-31T22:44:01Z",
+   "agent": "screener",
+   "event": "start",
+   "message": "Ranking the leaders"
   }
  ]
 }

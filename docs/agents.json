@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T22:44:09Z",
+ "updated": "2027-01-01T21:29:46Z",
  "agents": {
   "data": {
-   "state": "done",
-   "message": "2,659 stocks priced for 2026-12-31, 848 sessions of history Today's file is not out yet",
-   "started": "2026-12-31T22:43:06Z",
-   "finished": "2026-12-31T22:43:19Z"
+   "state": "failed",
+   "message": "File is not a zip file",
+   "started": "2027-01-01T21:29:42Z",
+   "finished": "2027-01-01T21:29:46Z"
   },
   "actions": {
    "state": "done",
@@ -818,6 +818,18 @@
    "agent": "reporter",
    "event": "done",
    "message": "Dashboard updated. Quiet day, no alert"
+  },
+  {
+   "t": "2027-01-01T21:29:42Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
+  },
+  {
+   "t": "2027-01-01T21:29:46Z",
+   "agent": "data",
+   "event": "failed",
+   "message": "File is not a zip file"
   }
  ]
 }

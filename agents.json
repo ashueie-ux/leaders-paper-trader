@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T21:29:46Z",
+ "updated": "2027-01-01T22:48:23Z",
  "agents": {
   "data": {
-   "state": "failed",
-   "message": "File is not a zip file",
-   "started": "2027-01-01T21:29:42Z",
-   "finished": "2027-01-01T21:29:46Z"
+   "state": "working",
+   "message": "Downloading NSE price files",
+   "started": "2027-01-01T22:48:23Z",
+   "finished": null
   },
   "actions": {
    "state": "done",
@@ -830,6 +830,12 @@
    "agent": "data",
    "event": "failed",
    "message": "File is not a zip file"
+  },
+  {
+   "t": "2027-01-01T22:48:23Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
   }
  ]
 }

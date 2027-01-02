@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:14:22Z",
+ "updated": "2027-01-02T06:14:33Z",
  "agents": {
   "data": {
    "state": "done",
@@ -48,6 +48,12 @@
    "message": "Dashboard updated. Quiet day, no alert",
    "started": "2026-12-31T22:44:07Z",
    "finished": "2026-12-31T22:44:09Z"
+  },
+  "news": {
+   "state": "working",
+   "message": "Reading company news",
+   "started": "2027-01-02T06:14:33Z",
+   "finished": null
   }
  },
  "log": [
@@ -866,6 +872,12 @@
    "agent": "actions",
    "event": "done",
    "message": "493 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2027-01-02T06:14:33Z",
+   "agent": "news",
+   "event": "start",
+   "message": "Reading company news"
   }
  ]
 }

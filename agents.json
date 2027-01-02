@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:18:21Z",
+ "updated": "2027-01-02T06:18:59Z",
  "agents": {
   "data": {
    "state": "done",
@@ -56,10 +56,10 @@
    "finished": "2027-01-02T06:17:06Z"
   },
   "auditor": {
-   "state": "working",
-   "message": "Rebuilding the ledger from raw prices",
+   "state": "done",
+   "message": "FAIL: ledger matches to 31 Dec, but both runs for 1 Jan crashed and it is not booked yet",
    "started": "2027-01-02T06:17:08Z",
-   "finished": null
+   "finished": "2027-01-02T06:18:59Z"
   }
  },
  "log": [
@@ -920,6 +920,12 @@
    "agent": "actions",
    "event": "done",
    "message": "493 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2027-01-02T06:18:59Z",
+   "agent": "auditor",
+   "event": "done",
+   "message": "FAIL: ledger matches to 31 Dec, but both runs for 1 Jan crashed and it is not booked yet"
   }
  ]
 }

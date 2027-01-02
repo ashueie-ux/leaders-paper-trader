@@ -90,7 +90,8 @@ def make_veto(c, state):
 
 def fetch():
     cfg = read(CONFIG / "books.json")
-    state, today = load_state(cfg), now_ist().date()
+    state, now = load_state(cfg), now_ist()
+    today = D.last_closed_day(now)
     with working("data", "Downloading NSE price files") as say:
         D.DAILY.mkdir(parents=True, exist_ok=True)
         D.refresh_reference()
@@ -101,9 +102,9 @@ def fetch():
         D.update_tri(date.fromisoformat(cfg["start_after"]), today)
         say.append(f"{p.traded[-1].sum():,} stocks priced for {p.dates[-1].date()}, {have + len(new):,} sessions of history")
         if str(p.dates[-1].date()) < str(today) and next_session(p.dates[-1].date()) <= str(today):
-            say.append("Today's file is not out yet")
-            if now_ist().hour >= 20:  # before the evening run it is simply too early
-                incident("late price file", f"No NSE file for {today} at {now_ist():%H:%M}")
+            say.append(f"The file for {today} is not out yet")
+            if now.hour >= 20 or today < now.date():  # before the evening run it is simply too early
+                incident("late price file", f"No NSE file for {today} at {now:%Y-%m-%d %H:%M}")
     with working("actions", "Checking splits, bonuses and jumps") as say:
         value = np.median(np.nan_to_num(p.value)[-60:], axis=0)
         mine = held(state)

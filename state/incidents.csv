@@ -1,2 +1,3 @@
 time,kind,detail
 2026-12-29 06:50,late price file,No NSE file for 2026-12-29 at 06:50
+2027-01-02 11:47,evening stopped,"Runs at 02:59 and 04:18 on 2027-01-02 failed: NSE answered with something that was not a zip file. 2027-01-01 not booked, no alert was sent"

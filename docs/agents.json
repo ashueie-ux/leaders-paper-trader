@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-01T22:48:28Z",
+ "updated": "2027-01-02T06:19:03Z",
  "agents": {
   "data": {
-   "state": "failed",
-   "message": "File is not a zip file",
-   "started": "2027-01-01T22:48:23Z",
-   "finished": "2027-01-01T22:48:28Z"
+   "state": "done",
+   "message": "2,654 stocks priced for 2027-01-01, 849 sessions of history",
+   "started": "2027-01-02T06:17:10Z",
+   "finished": "2027-01-02T06:17:22Z"
   },
   "actions": {
    "state": "done",
    "message": "493 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks",
-   "started": "2026-12-31T22:43:21Z",
-   "finished": "2026-12-31T22:43:43Z"
+   "started": "2027-01-02T06:17:24Z",
+   "finished": "2027-01-02T06:18:21Z"
   },
   "regime": {
    "state": "done",
@@ -48,6 +48,24 @@
    "message": "Dashboard updated. Quiet day, no alert",
    "started": "2026-12-31T22:44:07Z",
    "finished": "2026-12-31T22:44:09Z"
+  },
+  "news": {
+   "state": "done",
+   "message": "30 checked, 5 flagged caution, 0 avoid",
+   "started": "2027-01-02T06:14:33Z",
+   "finished": "2027-01-02T06:17:06Z"
+  },
+  "auditor": {
+   "state": "done",
+   "message": "FAIL: ledger matches to 31 Dec, but both runs for 1 Jan crashed and it is not booked yet",
+   "started": "2027-01-02T06:17:08Z",
+   "finished": "2027-01-02T06:18:59Z"
+  },
+  "improver": {
+   "state": "done",
+   "message": "Fixed the download crash and the missing alert, 2 tests added. No rule changes",
+   "started": "2027-01-02T06:19:01Z",
+   "finished": "2027-01-02T06:19:03Z"
   }
  },
  "log": [
@@ -842,6 +860,90 @@
    "agent": "data",
    "event": "failed",
    "message": "File is not a zip file"
+  },
+  {
+   "t": "2027-01-02T06:11:38Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
+  },
+  {
+   "t": "2027-01-02T06:13:36Z",
+   "agent": "data",
+   "event": "done",
+   "message": "2,654 stocks priced for 2027-01-01, 849 sessions of history"
+  },
+  {
+   "t": "2027-01-02T06:13:38Z",
+   "agent": "actions",
+   "event": "start",
+   "message": "Checking splits, bonuses and jumps"
+  },
+  {
+   "t": "2027-01-02T06:14:22Z",
+   "agent": "actions",
+   "event": "done",
+   "message": "493 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2027-01-02T06:14:33Z",
+   "agent": "news",
+   "event": "start",
+   "message": "Reading company news"
+  },
+  {
+   "t": "2027-01-02T06:17:06Z",
+   "agent": "news",
+   "event": "done",
+   "message": "30 checked, 5 flagged caution, 0 avoid"
+  },
+  {
+   "t": "2027-01-02T06:17:08Z",
+   "agent": "auditor",
+   "event": "start",
+   "message": "Rebuilding the ledger from raw prices"
+  },
+  {
+   "t": "2027-01-02T06:17:10Z",
+   "agent": "data",
+   "event": "start",
+   "message": "Downloading NSE price files"
+  },
+  {
+   "t": "2027-01-02T06:17:22Z",
+   "agent": "data",
+   "event": "done",
+   "message": "2,654 stocks priced for 2027-01-01, 849 sessions of history"
+  },
+  {
+   "t": "2027-01-02T06:17:24Z",
+   "agent": "actions",
+   "event": "start",
+   "message": "Checking splits, bonuses and jumps"
+  },
+  {
+   "t": "2027-01-02T06:18:21Z",
+   "agent": "actions",
+   "event": "done",
+   "message": "493 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks"
+  },
+  {
+   "t": "2027-01-02T06:18:59Z",
+   "agent": "auditor",
+   "event": "done",
+   "message": "FAIL: ledger matches to 31 Dec, but both runs for 1 Jan crashed and it is not booked yet"
+  },
+  {
+   "t": "2027-01-02T06:19:01Z",
+   "agent": "improver",
+   "event": "start",
+   "message": "Reviewing the week"
+  },
+  {
+   "t": "2027-01-02T06:19:03Z",
+   "agent": "improver",
+   "event": "done",
+   "message": "Fixed the download crash and the missing alert, 2 tests added. No rule changes"
   }
  ]
 }

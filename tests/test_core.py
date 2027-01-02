@@ -1,10 +1,11 @@
-import copy
+import copy, io
+from datetime import date, datetime
 
 import numpy as np
 import pandas as pd
 import pytest
 
-from leaders import engine, review, strategy as S
+from leaders import data as D, engine, review, strategy as S
 from leaders.data import Panel, find_gaps
 
 R = S.rules()
@@ -112,3 +113,19 @@ def test_rule_changes_are_locked_before_the_gate(monkeypatch):
     monkeypatch.setattr(review, "unlocked", lambda: False)
     with pytest.raises(SystemExit):
         review.add_challenger("C1", "slots=-6", "test", "2026-12-28")
+
+
+def test_web_page_instead_of_zip_stops_cleanly(monkeypatch):
+    answers = [b"<html>busy</html>", b"PK data"]
+    monkeypatch.setattr(D.time, "sleep", lambda s: None)
+    monkeypatch.setattr(D.urllib.request, "urlopen", lambda *a, **k: io.BytesIO(answers.pop(0) if len(answers) > 1 else answers[0]))
+    assert D.get("https://example.com/a.zip") == b"PK data"
+    answers[:] = [b"<html>busy</html>"]
+    with pytest.raises(D.DataError):
+        D.get("https://example.com/a.zip")
+    assert D.get("https://example.com/a.csv") == b"<html>busy</html>"
+
+
+def test_run_after_midnight_asks_for_the_session_that_ended():
+    assert D.last_closed_day(datetime(2027, 1, 2, 2, 59)) == date(2027, 1, 1)
+    assert D.last_closed_day(datetime(2027, 1, 1, 20, 17)) == date(2027, 1, 1)

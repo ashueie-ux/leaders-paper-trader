@@ -34,7 +34,10 @@ def get(url, tries=4):
     for k in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=40) as r:
-                return r.read()
+                raw = r.read()
+            if not url.endswith(".zip") or raw[:2] == b"PK":
+                return raw
+            err = "the answer was not a zip file"  # NSE sometimes sends a web page with status 200
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
@@ -115,6 +118,11 @@ def fetch_day(day):
 
 def sessions():
     return [date.fromisoformat(p.name[:10]) for p in sorted(DAILY.glob("*.csv.gz"))]
+
+
+def last_closed_day(now):
+    """The newest date whose session can be over, in India time. GitHub often starts the evening run after midnight."""
+    return now.date() if now.hour >= 16 else now.date() - timedelta(1)
 
 
 def update(until, start=None, workers=16):

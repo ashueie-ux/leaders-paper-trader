@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:18:59Z",
+ "updated": "2027-01-02T06:19:01Z",
  "agents": {
   "data": {
    "state": "done",
@@ -60,6 +60,12 @@
    "message": "FAIL: ledger matches to 31 Dec, but both runs for 1 Jan crashed and it is not booked yet",
    "started": "2027-01-02T06:17:08Z",
    "finished": "2027-01-02T06:18:59Z"
+  },
+  "improver": {
+   "state": "working",
+   "message": "Reviewing the week",
+   "started": "2027-01-02T06:19:01Z",
+   "finished": null
   }
  },
  "log": [
@@ -926,6 +932,12 @@
    "agent": "auditor",
    "event": "done",
    "message": "FAIL: ledger matches to 31 Dec, but both runs for 1 Jan crashed and it is not booked yet"
+  },
+  {
+   "t": "2027-01-02T06:19:01Z",
+   "agent": "improver",
+   "event": "start",
+   "message": "Reviewing the week"
   }
  ]
 }

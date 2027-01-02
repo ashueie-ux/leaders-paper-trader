@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:17:22Z",
+ "updated": "2027-01-02T06:17:24Z",
  "agents": {
   "data": {
    "state": "done",
@@ -8,10 +8,10 @@
    "finished": "2027-01-02T06:17:22Z"
   },
   "actions": {
-   "state": "done",
-   "message": "493 price adjustments on file, 0 corrected from NSE's list, 0 questions on held stocks",
-   "started": "2027-01-02T06:13:38Z",
-   "finished": "2027-01-02T06:14:22Z"
+   "state": "working",
+   "message": "Checking splits, bonuses and jumps",
+   "started": "2027-01-02T06:17:24Z",
+   "finished": null
   },
   "regime": {
    "state": "done",
@@ -908,6 +908,12 @@
    "agent": "data",
    "event": "done",
    "message": "2,654 stocks priced for 2027-01-01, 849 sessions of history"
+  },
+  {
+   "t": "2027-01-02T06:17:24Z",
+   "agent": "actions",
+   "event": "start",
+   "message": "Checking splits, bonuses and jumps"
   }
  ]
 }
